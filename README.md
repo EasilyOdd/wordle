@@ -1,1 +1,1 @@
-Goofing around to give valid Wordle words
+Goofing around to list valid Wordle words
