@@ -1,1 +1,1 @@
-Goofing around with BASH to give valid Wordle words
+Goofing around to give valid Wordle words
